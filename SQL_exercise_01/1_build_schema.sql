@@ -24,6 +24,7 @@ INSERT INTO Manufacturers(Code,Name) VALUES(3,'Hewlett-Packard');
 INSERT INTO Manufacturers(Code,Name) VALUES(4,'Iomega');
 INSERT INTO Manufacturers(Code,Name) VALUES(5,'Fujitsu');
 INSERT INTO Manufacturers(Code,Name) VALUES(6,'Winchester');
+-- The following data is inserted into the Products table
 
 INSERT INTO Products(Code,Name,Price,Manufacturer) VALUES(1,'Hard drive',240,5);
 INSERT INTO Products(Code,Name,Price,Manufacturer) VALUES(2,'Memory',120,6);
